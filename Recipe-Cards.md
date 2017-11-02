@@ -3,6 +3,7 @@ Make activities more visible on facilitator dashboard:
 ### Mockup
 Current activities
 
+
 [[/images/recipe-cards/learning-circles-current-dash-activities.png]]
 
 Proposal

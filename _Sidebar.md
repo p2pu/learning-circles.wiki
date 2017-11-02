@@ -1,3 +1,3 @@
-- [[Roadmap]]
+[[Roadmap]]
 # Feature planning
-- [[Improved signup]]
+[[Improved signup]]

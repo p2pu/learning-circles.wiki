@@ -21,4 +21,4 @@ _How are we verifying that the problem exists_
 
 ## Wireframes
 
-## How will we know it worked?
+# How will we know it worked?

@@ -1,6 +1,6 @@
 High level roadmap tied to specific features and ideas for learning circles.
 
-## [[User testing: feedback from Organizers & Facilitators|user-testing]]
+## User testing: feedback from Organizers & Facilitators
 **Timeframe**: Nov 2017
 
 **Status**: in progress
@@ -10,7 +10,7 @@ High level roadmap tied to specific features and ideas for learning circles.
 - Evaluate data from website to better understand website usage
 
 
-## [[Improve visibility of recipe cards|recipe-cards]]
+## Improve visibility of recipe cards
 **Timeframe**: Nov 2017
 
 **Status**: Wireframes
@@ -24,6 +24,6 @@ High level roadmap tied to specific features and ideas for learning circles.
 
 **Brief**: Tools and data needed by community manager to reach out to facilitator community and provide guidance where needed.
 
-## [[Improved sign up flow|improved-signup]]
+## Improved sign up flow
 - Better optimize learning circle creation
 - Improved signup process

@@ -10,11 +10,10 @@ High level roadmap tied to specific features and ideas for learning circles.
 - Evaluate data from website to better understand website usage
 
 
-## [[Feature recipe cards on the same level as courses|recipe-cards]]
-- Recipe card page - www.p2pu.org/en/activities/
-- Link to recipe cards from www.p2pu.org/en/facilitate/
-- Link with visual queue from facilitator dashboard
-- Top level resource - top level resource to help people facilitate
+## [[Improve visibility of recipe cards|recipe-cards]]
+**Time frame**: Nov 2017<br/>
+**Status**: Wireframes
+**Brief**: Make activities in recipe card more visible to facilitators.
 
 ## [[Community manager features|community-manager]]
 - Email to community manager when a first learning circle is created

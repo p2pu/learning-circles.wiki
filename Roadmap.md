@@ -17,11 +17,12 @@ High level roadmap tied to specific features and ideas for learning circles.
 
 **Brief**: Make activities in recipe card more visible to facilitators.<br/>
 
-## [[Community manager features|community-manager]]
-- Email to community manager when a first learning circle is created
-- Email to community manager after a learning circle finished
-- Get list of facilitators by date of most recent learning circle. 
-- CSV export of relevant data
+## Community manager features
+**Timeframe**: Dec 2017
+
+**Status**: Planning
+
+**Brief**: Tools and data needed by community manager to reach out to facilitator community and provide guidance where needed.
 
 ## [[Improved sign up flow|improved-signup]]
 - Better optimize learning circle creation

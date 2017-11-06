@@ -1,8 +1,14 @@
 High level roadmap tied to specific features and ideas for learning circles.
 
 ## [[User testing: feedback from Organizers & Facilitators|user-testing]]
+**Time frame**: Nov 2017
+
+**Status**: in progress
+
+**Brief**
 - Setup process + strategy for doing testing with users
 - Evaluate data from website to better understand website usage
+
 
 ## [[Feature recipe cards on the same level as courses|recipe-cards]]
 - Recipe card page - www.p2pu.org/en/activities/

@@ -1,10 +1,8 @@
 High level roadmap tied to specific features and ideas for learning circles.
 
 ## [[User testing: feedback from Organizers & Facilitators|user-testing]]
-**Time frame**: Nov 2017
-
-**Status**: in progress
-
+**Time frame**: Nov 2017<br/>
+**Status**: in progress<br/>
 **Brief**
 - Setup process + strategy for doing testing with users
 - Evaluate data from website to better understand website usage
@@ -12,8 +10,8 @@ High level roadmap tied to specific features and ideas for learning circles.
 
 ## [[Improve visibility of recipe cards|recipe-cards]]
 **Time frame**: Nov 2017<br/>
-**Status**: Wireframes
-**Brief**: Make activities in recipe card more visible to facilitators.
+**Status**: Wireframes<br/>
+**Brief**: Make activities in recipe card more visible to facilitators.<br/>
 
 ## [[Community manager features|community-manager]]
 - Email to community manager when a first learning circle is created

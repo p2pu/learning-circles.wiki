@@ -24,7 +24,9 @@ High level roadmap tied to specific features and ideas for learning circles.
 
 **Status**: Wireframes
 
-**Brief**: Make activities in recipe card more visible to facilitators.<br/>
+**Brief**: Make activities in recipe card more visible to facilitators.
+
+**[Notes](https://docs.google.com/document/d/1uWJOXW2W_JZNV3H_aEixinReZOE4QhhzcgE9AHXfGl4/edit#)**
 
 ## Community manager features
 **Timeframe**: Dec 2017

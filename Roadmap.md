@@ -32,4 +32,5 @@ High level roadmap tied to specific features and ideas for learning circles.
 ## Improved sign up flow
 - Better optimize learning circle creation
 - Improved signup process
+
 **[Notes](https://docs.google.com/document/d/1t4riIinUO2Hf8hNQF2OZhkd9dUlnhY1WqtXkwhGx_T4/edit#heading=h.gn8qooyivos5)**

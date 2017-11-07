@@ -12,6 +12,8 @@ High level roadmap tied to specific features and ideas for learning circles.
 - Setup process + strategy for doing testing with users
 - Evaluate data from website to better understand website usage
 
+**[Notes](https://docs.google.com/document/d/1J9WCb-6YiqW1XCgS6Xtjei3Rs7vrFSyZgVEAQ9zy5oo/edit#heading=h.6o5jsgvicu22)**
+
 
 ## Improve visibility of recipe cards
 **Timeframe**: Nov 2017

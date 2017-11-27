@@ -35,7 +35,7 @@ High level roadmap tied to specific features and ideas for learning circles.
 
 **Brief**: Tools and data needed by community manager to reach out to facilitator community and provide guidance where needed.
 
-## Improved sign up flow
+## Improved sign up & learning circle creation flow
 - Better optimize learning circle creation
 - Improved signup process
 

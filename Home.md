@@ -6,9 +6,9 @@ The [[Release notes]] page shows the previously completed features.
 
 ## Process
 
-After an issue has been identified or a new idea had, it will enter the Feature Roadmap with the status of "clarify/prioritize". Once it's been clarified and prioritized, it will enter the "planned" status. Once implementation starts, the status should be updated to "in progress". Once the feature is done, it will be moved to the [[Release Notes]] page with a brief description of what has been done and a screenshot or two if applicable.
+The path a feature would typically take is **suggested** -> **clarify/prioritize** -> **planned** -> **in progress** -> **done**.
 
-Thus the path a feature would typically take is **suggested** -> **clarify/prioritize** -> **planned** -> **in progress** -> **done**.
+After an issue has been identified or a new idea had, it will enter the **Feature Roadmap** with the status of "clarify/prioritize". Once it's been clarified and prioritized, it will enter the "planned" status. Once implementation starts, the status should be updated to "in progress". Once the feature is done, it will be moved to the [[Release Notes]] page with a brief description of what has been done and a screenshot or two if applicable.
 
 The **Feature roadmap** and **Release notes** pages are meant to be updated only when things change, address issues at a high level (discussion and details should be kept in linked Google docs or other ephemeral places) and should be considered a more persistent place for information.
 

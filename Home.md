@@ -1,4 +1,4 @@
-This wiki is used to give a high level overview of what is planned for the learning circles dashboard. You can find the user documentation [here](http://learning-circles.readthedocs.io/en/latest/).
+This wiki gives a high level overview of what is planned for the learning circles dashboard. You can find the user documentation [here](http://learning-circles.readthedocs.io/en/latest/).
 
 To see what is currently being planned for learning circles, see the [[Feature Roadmap|Roadmap]].
 

@@ -1,6 +1,6 @@
 This Wiki gives a high level overview of what is planned for the learning circles dashboard. You can find the user documentation [here](http://learning-circles.readthedocs.io/en/latest/).
 
-The [[Feature roadmap|Roadmap]] shows what is currently planned for learning circles.
+The [[Roadmap]] shows what is currently planned for learning circles.
 
 The [[Release notes]] page shows the previously completed features.
 

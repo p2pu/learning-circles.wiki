@@ -1,4 +1,8 @@
-This is a place for documenting the development of learning circles. For user documentation, please see [readTheDocs](http://learning-circles.readthedocs.io/en/latest/).
+This wiki is used to give a high level overview of what is planned for the learning circles dashboard. You can find the user documentation [here](http://learning-circles.readthedocs.io/en/latest/).
+
+To see what is currently being planned for learning circles, see the [Feature Roadmap]().
+
+--- 
 
 ## Type of info on this wiki
  - Info that doesn't change ofter

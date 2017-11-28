@@ -5,9 +5,6 @@
 **[Notes](https://docs.google.com/document/d/1p7sR5a2BU5kMi_ga7WLkT1Qxq9orcmLusR-Nr1yngcA/edit#heading=h.3iezvdvocc5f)**
 
 ## Domain organization
-
-Integrate learning circles into www.p2pu.org
-
 **Released**: Sept 2017
 
 Separation between learningcircles.p2pu.org and www.p2pu.org caused confusion for facilitators, learners and other interested parties. To address the issue, learning circles has been put front and center on www.p2pu.org. Learners can now find learning circles they are interested in by going to www.p2pu.org instead of learningcircles.p2pu.org.

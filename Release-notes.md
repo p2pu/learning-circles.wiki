@@ -1,11 +1,10 @@
-
 ## Landing page improvements
 **Released**: Nov 2017
 
+After integrating learning circles into www.p2pu.org we updated our landing page to redirect learners at www.p2pu.org/en/learningcircles/ and display an overview of what is going on, on the landing page.
+
 <a href="https://github.com/p2pu/wiki-images/blob/master/2017-11-p2pu-org.png"><img width="150" height="150" src="https://github.com/p2pu/wiki-images/blob/master/2017-11-p2pu-org-500px.png"></a>
 
-
-**[Notes](https://docs.google.com/document/d/1p7sR5a2BU5kMi_ga7WLkT1Qxq9orcmLusR-Nr1yngcA/edit#heading=h.3iezvdvocc5f)**
 
 ## Domain organization
 **Released**: Sept 2017

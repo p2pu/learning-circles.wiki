@@ -15,3 +15,5 @@ In addition, we update the site header and navigation to be consistent across th
 **Released**: Sept 2017
 
 As learning circles are expanding, there are more courses that are added and used by learning circles. To make course selection easier a dedicated page for browsing courses was created that can be used to learn more about courses, create a learning circle using the course and leave feedback on the course.
+
+<a href="https://github.com/p2pu/wiki-images/blob/master/2017-course-page.png"><img width="150" height="150" src="https://github.com/p2pu/wiki-images/blob/master/2017-course-page-500px.png"></a>

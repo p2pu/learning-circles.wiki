@@ -1,4 +1,4 @@
-This Wiki gives a high level overview of what is planned for the learning circles dashboard. You can find the user documentation [here](http://learning-circles.readthedocs.io/en/latest/).
+This Wiki gives an overview of what is planned for learning circle development. You can find the user documentation [here](http://learning-circles.readthedocs.io/en/latest/).
 
 The [[Roadmap]] shows what is currently planned for learning circles.
 
@@ -6,11 +6,17 @@ The [[Release notes]] page shows the previously completed features.
 
 ## Process
 
-The path a feature would typically take is **suggested** -> **clarify/prioritize** -> **planned** -> **in progress** -> **done**.
+The typical path of a feature is **suggested** -> **prioritize/clarify** -> **planned** -> **in progress** -> **done**.
 
-After an issue has been identified or a new idea had, it will enter the **Feature Roadmap** with the status of "clarify/prioritize". Once it's been clarified and prioritized, it will enter the "planned" status. Once implementation starts, the status should be updated to "in progress". Once the feature is done, it will be moved to the [[Release Notes]] page with a brief description of what has been done and a screenshot or two if applicable.
+Features are ideas for functionality that will improve learning circle tools for the whole community or address issues the community is currently experiencing. As issues are encountered or new ideas occur, they are recorded as new GitHub issues.
 
-The **Feature roadmap** and **Release notes** pages are meant to be updated only when things change, address issues at a high level (discussion and details should be kept in linked Google docs or other ephemeral places) and should be considered a more persistent place for information.
+From time to time, features are prioritize to determine what should be worked on. A features typically falls into 1 of 2 categories - 1. something that needs to be fixed or improved as part of a current program or 2. something that could be included in a new program for which funds still need to be raised. During the prioritization phase it is common that some time is spent clarifying the feature.
+
+After a feature has been prioritized, it will enter the [[Roadmap]] with the status of "planned" and once implementation starts, the status will be updated to "in progress". 
+
+When a feature is done, it will be moved to the [[Release Notes]] page with a brief description of what has been done and a screenshot or two if applicable.
+
+The **Feature roadmap** and **Release notes** address features at a high level and are meant to be updated only when things change. Discussion and details should be kept in linked Google docs or other ephemeral places. The **Feature roadmap** and **Release notes** should be considered a more persistent place for information.
 
 ## Participating in the progress
 

@@ -1,7 +1,7 @@
 ## Landing page improvements
 **Released**: Nov 2017
 
-After integrating learning circles into www.p2pu.org we updated our landing page to redirect learners at www.p2pu.org/en/learningcircles/ and display an overview of what is going on, on the landing page.
+After integrating learning circles into www.p2pu.org we updated our landing page to redirect learners at www.p2pu.org/en/learning-circles/ and display an overview of what is going on, on the landing page.
 
 <a href="https://github.com/p2pu/wiki-images/blob/master/2017-11-p2pu-org.png"><img width="150" height="150" src="https://github.com/p2pu/wiki-images/blob/master/2017-11-p2pu-org-500px.png"></a>
 

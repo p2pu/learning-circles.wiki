@@ -1,3 +1,10 @@
+## Recipe card visibility
+
+To make recipe cards more visible and allow facilitator to access all the recipe cards, we tweaked the facilitator dashboard.
+
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-01-16-facilitator-dash-recipe-cards.png"><img with="150" height="150" src="https://github.com/p2pu/wiki-images/raw/master/2018-01-16-facilitator-dash-recipe-cards.png"></a>
+
+
 ## Landing page improvements
 **Released**: Nov 2017
 

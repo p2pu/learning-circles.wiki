@@ -13,16 +13,6 @@ High level roadmap tied to specific features and ideas for learning circles.
 
 **[Notes](https://docs.google.com/document/d/1J9WCb-6YiqW1XCgS6Xtjei3Rs7vrFSyZgVEAQ9zy5oo/edit#heading=h.6o5jsgvicu22)**
 
-
-## Improve visibility of recipe cards
-**Timeframe**: Nov 2017
-
-**Status**: Wireframes
-
-**Brief**: Make activities in recipe card more visible to facilitators.
-
-**[Notes](https://docs.google.com/document/d/1uWJOXW2W_JZNV3H_aEixinReZOE4QhhzcgE9AHXfGl4/edit#)**
-
 ## Community manager features
 **Timeframe**: Dec 2017
 

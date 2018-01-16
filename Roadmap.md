@@ -1,10 +1,5 @@
 High level roadmap tied to specific features and ideas for learning circles.
 
-## Landing page improvements
-**Timeframe**: Oct/Nov 2017
-
-**Status**: in progress
-
 **[Notes](https://docs.google.com/document/d/1p7sR5a2BU5kMi_ga7WLkT1Qxq9orcmLusR-Nr1yngcA/edit#heading=h.3iezvdvocc5f)**
 
 ## User testing: feedback from Organizers & Facilitators

@@ -26,6 +26,10 @@ The way accounts are created also received some attention. In the past when you 
 
 We've updated the process so that you can immediately set a password and log in. You still need to confirm your email before you can publish a learning circle, but in the mean time, you can start creating draft learning circles.
 
+Logged in users will see a profile link on www.p2pu.org:
+
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-topnav.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-topnav.png"></a>
+
 We've also update the format of the weekly update email for team organizers. Learning circles with feedback are highlighted followed by a list of all the learning circles that happened during the previous week.
 
 <a href="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-weekly-update.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-weekly-update.png"></a>

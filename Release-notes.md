@@ -1,3 +1,30 @@
+## Improved learning circle & account creation
+**Released**: 1 March 2018
+
+We updated the learning circle creation dialog. We split it into several steps and added a sidebar with content to help you create your learning circle:
+
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-1.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-1.png"></a>
+
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-2.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-2.png"></a>
+
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-3.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-3.png"></a>
+
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-4.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-4.png"></a>
+
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-5.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-5.png"></a>
+
+This change also brings two often requested features:
+
+1. The ability to save a learning circle as a draft and publish later
+2. The ability for you to add an additional question for learners when they sign up to a learning circle
+
+The way accounts are created also received some attention. In the past when you created an account, you first had to reset you password using a link in an email we've sent you before you could log in and create a learning circle.
+
+
+
+We've updated the process so that you can immediately set a password and log in. You still need to confirm your email before you can publish a learning circle, but in the mean time, you can start creating draft learning circles.
+
+
 ## Recipe card visibility
 
 To make recipe cards more visible and allow facilitator to access all the recipe cards, we tweaked the facilitator dashboard.

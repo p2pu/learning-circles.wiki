@@ -13,20 +13,22 @@ We updated the learning circle creation dialog. We split it into several steps a
 
 <a href="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-5.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-lc-create-5.png"></a>
 
-This change also brings two often requested features:
+This release also brings two often requested features:
 
 1. The ability to save a learning circle as a draft and publish later
 2. The ability for you to add an additional question for learners when they sign up to a learning circle
 
+
+
 The way accounts are created also received some attention. In the past when you created an account, you first had to reset you password using a link in an email we've sent you before you could log in and create a learning circle.
 
-
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-signup.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-signup.png"></a>
 
 We've updated the process so that you can immediately set a password and log in. You still need to confirm your email before you can publish a learning circle, but in the mean time, you can start creating draft learning circles.
 
+We've also update the format of the weekly update email for team organizers. Learning circles with feedback are highlighted followed by a list of all the learning circles that happened during the previous week.
 
-We've also update the format of the weekly update email for team organizers.
-
+-------------
 
 
 ## Recipe card visibility

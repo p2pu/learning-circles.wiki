@@ -28,6 +28,8 @@ We've updated the process so that you can immediately set a password and log in.
 
 We've also update the format of the weekly update email for team organizers. Learning circles with feedback are highlighted followed by a list of all the learning circles that happened during the previous week.
 
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-weekly-update.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-03-01-weekly-update.png"></a>
+
 -------------
 
 

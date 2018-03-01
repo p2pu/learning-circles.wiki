@@ -25,6 +25,10 @@ The way accounts are created also received some attention. In the past when you 
 We've updated the process so that you can immediately set a password and log in. You still need to confirm your email before you can publish a learning circle, but in the mean time, you can start creating draft learning circles.
 
 
+We've also update the format of the weekly update email for team organizers.
+
+
+
 ## Recipe card visibility
 
 To make recipe cards more visible and allow facilitator to access all the recipe cards, we tweaked the facilitator dashboard.

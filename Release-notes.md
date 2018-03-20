@@ -1,3 +1,17 @@
+## Signup email for learners and facilitators
+**Released**: 14 March 2018
+
+Based on feedback we've received from the community, we decided to create a signup confirmation email for learners. The purpose of this email is to
+
+1. Confirm to learners that they are signed up
+2. Introduce learners to their facilitators
+3. Introduce learners to P2PU and peer learning
+4. Share a tip from a previous learning circle
+
+Facilitators are copied in the email and both learner and facilitator can reply to the email to communicate with each other.
+
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-03-29-signup-email.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-03-29-signup-email.png"></a>
+
 ## Improved learning circle & account creation
 **Released**: 1 March 2018
 

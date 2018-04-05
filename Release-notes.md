@@ -11,7 +11,9 @@ Learners are sent a message during their last learning circle meeting. This mess
 
 Facilitators are sent a message 1 week after their learning circle finished.
 
-<<screenshot of email and survey>>
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey-email.png"><img with="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey-email.png"></a>
+
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey.png"><img with="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey.png"></a>
 
 We've also added a new final week activity for learning circles. Facilitators will receive a email asking them for advice to another learning circle starting soon. Facilitators can reply to this email during the last learning circle meeting and add anything they wish. This is a bit of an experiment, so we hope that you surprise us!
 

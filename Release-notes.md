@@ -1,3 +1,24 @@
+## New user and facilitator surveys and last week activities
+**Released**: 5 April 2018
+
+To get a better idea of how learners and facilitators experience learning circles, we've updated the learner and facilitator surveys. 
+
+Learners are sent a message during their last learning circle meeting. This message contains a unique link that takes them to a survey for their learning circle.
+
+<<screenshot of email and survey>>
+
+Facilitators are sent a message 1 week after their learning circle finished.
+
+<<screenshot of email and survey>>
+
+We've also added a new final week activity for learning circles. Facilitators will receive a email asking them for advice to another learning circle starting soon. Facilitators can reply to this email during the last learning circle meeting and add anything they wish. This is a bit of an experiment, so we hope that you surprise us!
+
+<<screenshot of email>>
+
+Organizers will notice that we are continuing improving the weekly update. Learning circles that ended the week before are highlighted so that organizers can easily identify when to follow up with facilitators.
+
+<<screenshot of weekly report>>
+
 ## Signup email for learners and facilitators
 **Released**: 14 March 2018
 

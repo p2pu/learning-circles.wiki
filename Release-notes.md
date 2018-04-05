@@ -21,7 +21,7 @@ We've also added a new final week activity for learning circles. Facilitators wi
 
 Organizers will notice that we are continuing improving the weekly update. Learning circles that ended the week before are highlighted so that organizers can easily identify when to follow up with facilitators.
 
-<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-weekly-update.png"><img with="400" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-weekly-update.png"></a>
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-weekly-update.png"><img height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-weekly-update.png"></a>
 
 ## Signup email for learners and facilitators
 **Released**: 14 March 2018

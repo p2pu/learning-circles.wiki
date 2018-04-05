@@ -5,12 +5,9 @@ To get a better idea of how learners and facilitators experience learning circle
 
 Learners are sent a message during their last learning circle meeting. This message contains a unique link that takes them to a survey for their learning circle.
 
-<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey-email.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey-email.png"></a>
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey-email.png"><img with="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey-email.png"></a>
 
-<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey.png"><img with="500" height="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey.png"></a>
-
-
-
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey.png"><img with="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey.png"></a>
 
 Facilitators are sent a message 1 week after their learning circle finished.
 

@@ -5,19 +5,19 @@ To get a better idea of how learners and facilitators experience learning circle
 
 Learners are sent a message during their last learning circle meeting. This message contains a unique link that takes them to a survey for their learning circle.
 
-<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey-email.png"><img with="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey-email.png"></a>
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey-email.png"><img with="400" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey-email.png"></a>
 
-<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey.png"><img with="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey.png"></a>
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey.png"><img with="400" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-learner-survey.png"></a>
 
 Facilitators are sent a message 1 week after their learning circle finished.
 
-<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey-email.png"><img with="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey-email.png"></a>
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey-email.png"><img with="400" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey-email.png"></a>
 
-<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey.png"><img with="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey.png"></a>
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey.png"><img with="400" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-facilitator-survey.png"></a>
 
 We've also added a new final week activity for learning circles. Facilitators will receive a email asking them for advice to another learning circle starting soon. Facilitators can reply to this email during the last learning circle meeting and add anything they wish. This is a bit of an experiment, so we hope that you surprise us!
 
-<<screenshot of email>>
+<a href="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-final-week-activity-email.png"><img with="500" src="https://github.com/p2pu/wiki-images/raw/master/2018-04-05-final-week-activity-email.png"></a>
 
 Organizers will notice that we are continuing improving the weekly update. Learning circles that ended the week before are highlighted so that organizers can easily identify when to follow up with facilitators.
 

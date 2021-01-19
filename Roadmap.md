@@ -1,27 +1,3 @@
 High level roadmap tied to specific features and ideas for learning circles.
 
 **[Notes](https://docs.google.com/document/d/17ZWndqIlppfHWPfhSi3jkwOZytJSpZaM6a3ZgVoXIRA/edit)**
-
-## User testing: feedback from Organizers & Facilitators
-**Timeframe**: Nov 2017
-
-**Status**: in progress
-
-**Brief**
-- Setup process + strategy for doing testing with users
-- Evaluate data from website to better understand website usage
-
-**[Notes](https://docs.google.com/document/d/1J9WCb-6YiqW1XCgS6Xtjei3Rs7vrFSyZgVEAQ9zy5oo/edit#heading=h.6o5jsgvicu22)**
-
-## Community manager features
-**Timeframe**: Dec 2017
-
-**Status**: Planning
-
-**Brief**: Tools and data needed by community manager to reach out to facilitator community and provide guidance where needed.
-
-## Improved sign up & learning circle creation flow
-- Better optimize learning circle creation
-- Improved signup process
-
-**[Notes](https://docs.google.com/document/d/1t4riIinUO2Hf8hNQF2OZhkd9dUlnhY1WqtXkwhGx_T4/edit#heading=h.gn8qooyivos5)**
